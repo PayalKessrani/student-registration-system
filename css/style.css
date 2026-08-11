@@ -1,0 +1,174 @@
+body {
+    background-color: #f5f7fb;
+    font-family: Arial, sans-serif;
+    color: #212529;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #0d6efd, #6f42c1);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.header p {
+    margin: 0;
+    opacity: 0.9;
+}
+
+
+/* Cards */
+.registration-card,
+.students-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.section-title {
+    font-weight: 700;
+    color: #212529;
+}
+
+
+/* Form */
+.form-label {
+    font-weight: 600;
+}
+
+.form-control {
+    padding: 12px 15px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+
+/* Error messages */
+.error-message {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 5px;
+    min-height: 20px;
+}
+
+
+/* Buttons */
+.btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+/* Student count */
+.student-count {
+    background-color: #e7f1ff;
+    color: #0d6efd;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* Table */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f1f4f9;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    vertical-align: middle;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.delete-btn {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.edit-btn:hover,
+.delete-btn:hover {
+    opacity: 0.8;
+}
+
+
+/* Empty message */
+.empty-message {
+    text-align: center;
+    padding: 30px;
+    color: #6c757d;
+}
+
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    background-color: #212529;
+    color: white;
+}
+
+.footer p {
+    margin: 0;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .registration-card,
+    .students-card {
+        padding: 20px;
+    }
+
+    .students-card .d-flex {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 15px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+}

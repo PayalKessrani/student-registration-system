@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration System</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>Student Registration System</h1>
+            <p>Register and manage student information easily</p>
+        </div>
+    </header>
+
+    <!-- Registration Section -->
+    <main class="container py-5">
+
+        <div class="registration-card">
+
+            <h2 class="section-title">Student Registration</h2>
+            <p class="text-muted mb-4">
+                Fill in the details below to register a student.
+            </p>
+
+            <form id="studentForm" novalidate>
+
+                <div class="row g-4">
+
+                    <!-- Full Name -->
+                    <div class="col-md-6">
+                        <label for="fullName" class="form-label">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="fullName"
+                            placeholder="Enter full name"
+                        >
+
+                        <div class="error-message" id="nameError"></div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="email"
+                            placeholder="Enter email address"
+                        >
+
+                        <div class="error-message" id="emailError"></div>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="col-md-6">
+                        <label for="phone" class="form-label">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="phone"
+                            placeholder="03XX-XXXXXXX"
+                        >
+
+                        <div class="error-message" id="phoneError"></div>
+                    </div>
+
+                    <!-- Course -->
+                    <div class="col-md-6">
+                        <label for="course" class="form-label">
+                            Course Name
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="course"
+                            placeholder="Enter course name"
+                        >
+
+                        <div class="error-message" id="courseError"></div>
+                    </div>
+
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                        Register Student
+                    </button>
+
+                    <button
+                        type="button"
+                        class="btn btn-secondary d-none"
+                        id="cancelBtn"
+                    >
+                        Cancel Edit
+                    </button>
+                </div>
+
+            </form>
+        </div>
+
+
+        <!-- Student Table -->
+        <div class="students-card mt-5">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h2 class="section-title mb-1">Registered Students</h2>
+                    <p class="text-muted mb-0">
+                        Student records are displayed below.
+                    </p>
+                </div>
+
+                <span class="student-count" id="studentCount">
+                    0 Students
+                </span>
+            </div>
+
+            <div class="table-responsive">
+
+                <table class="table align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Full Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Course</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTableBody">
+                        <!-- Student records will appear here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Empty Message -->
+            <div id="emptyMessage" class="empty-message">
+                No students registered yet.
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Student Registration System</p>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
